@@ -1,0 +1,30 @@
+# Compiled executables
+wcat
+wgrep
+wzip
+wunzip
+*.out
+a.out
+
+# Object files
+*.o
+*.a
+
+# Test output directories
+tests-out/
+**/tests-out/
+
+# IDE/Editor configs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Core dumps
+core
+core.*
